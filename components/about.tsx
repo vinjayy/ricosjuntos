@@ -58,13 +58,13 @@ export function About() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
+                {/* <div className="flex items-center gap-4">
                   <Phone className="w-6 h-6 text-black flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">Telepon</h4>
                     <p className="text-gray-600">08818080488</p>
                   </div>
-                </div>
+                </div> */}
 
                 <div className="flex items-center gap-4">
                   <Mail className="w-6 h-6 text-black flex-shrink-0" />
